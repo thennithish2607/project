@@ -1,0 +1,7 @@
+<form th:object="${user}" method="post">
+ <input th:field="*{username}" placeholder="Username"/>
+ <span th:errors="*{username}"></span><br>
+ <input th:field="*{password}" type="password" placeholder="Password"/>
+ <span th:errors="*{password}"></span><br>
+ <button>Signup</button>
+</form>

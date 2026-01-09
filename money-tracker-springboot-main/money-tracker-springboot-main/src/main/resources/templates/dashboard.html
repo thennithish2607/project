@@ -1,0 +1,12 @@
+<h2>Welcome <span th:text="${username}"></span></h2>
+<a href="/income">Add Income</a>
+<a href="/expense">Add Expense</a>
+<a href="/logout">Logout</a>
+<table border="1">
+<tr><th>Type</th><th>Amount</th><th>Description</th></tr>
+<tr th:each="t:${transactions}">
+<td th:text="${t.type}"></td>
+<td th:text="${t.amount}"></td>
+<td th:text="${t.description}"></td>
+</tr>
+</table>
